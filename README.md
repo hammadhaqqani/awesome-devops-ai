@@ -556,6 +556,7 @@ AI tools for log analysis, pattern detection, and debugging production systems.
 
 General-purpose AI agent frameworks with strong infrastructure and DevOps use cases.
 
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source (Apache-2.0) control plane for AI agents that runs agent runtimes like Hermes and OpenClaw on your own Kubernetes cluster, deployed with Helm.
 - [agentregistry](https://github.com/agentregistry-dev/agentregistry) - Centralized registry for curating, publishing, and deploying trusted MCP servers, agents, and skills.
 - [AutoGen](https://github.com/microsoft/autogen) - Microsoft's multi-agent framework supporting infrastructure workflows with tool use, code execution, and human-in-the-loop approvals.
 - [Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview) - Anthropic's framework for building agentic applications with tool use, orchestration, and guardrails for infrastructure automation.
