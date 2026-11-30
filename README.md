@@ -372,6 +372,7 @@ AI and automation tools for cloud cost management, FinOps, and resource optimiza
 
 - [Anodot](https://www.anodot.com/) - AI-powered cloud cost management with autonomous anomaly detection, optimization recommendations, and commitment management.
 - [CAST AI](https://cast.ai/) - AI-powered Kubernetes cost optimization with automated rightsizing, spot instance management, and cluster autoscaling.
+- [CloudQuell](https://www.cloudquell.com/) - Cloud, data and AI cost management (FinOps) platform offering unified cost visibility, AI-powered cost explanations, anomaly detection, cost allocation, savings recommendations and hosted MCP integration.
 - [CloudZero](https://www.cloudzero.com/) - Cloud cost intelligence platform with AI-driven cost allocation, anomaly detection, and unit economics tracking.
 - [Finout](https://www.finout.io/) - FinOps platform with AI-powered cost allocation across cloud, Kubernetes, and SaaS that combines billing data with observability.
 - [Kubecost](https://github.com/kubecost/kubecost) - Real-time Kubernetes cost monitoring by service, deployment, namespace, and container with cloud billing integration.
