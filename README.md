@@ -6,7 +6,7 @@ The AI revolution is transforming how infrastructure is built, monitored, and op
 
 **Why this list?** Engineers are adopting AI tooling faster than any technology shift in history, but the landscape is fragmented across hundreds of repos, products, and frameworks. This is one place to find them all.
 
-**544 tools** across **20 categories** — updated December 2026. See the [Quick Start Guide](GUIDE.md) for role-based recommendations.
+**543 tools** across **20 categories** — updated December 2026. See the [Quick Start Guide](GUIDE.md) for role-based recommendations.
 
 If this list is useful, please give it a star to help others find it.
 
@@ -48,7 +48,7 @@ If this list is useful, please give it a star to help others find it.
 
 ## What's New
 
-**December 2026** — Merged 3 community PRs adding 3 link-verified entries: **Agent Frameworks** (1): Agent Barn. **MCP Servers** (1): Buddy.Works MCP Server. **FinOps** (1): Kaeso. **Total: 544 tools** across 20 categories.
+**December 2026** — Merged 3 community PRs adding 3 link-verified entries: **Agent Frameworks** (1): Agent Barn. **MCP Servers** (1): Buddy.Works MCP Server. **FinOps** (1): Kaeso. Removed OpenClaw Monitor, whose GitHub repo and account were deleted. **Total: 543 tools** across 20 categories.
 
 **November 2026** — Merged 2 community PRs adding 2 link-verified entries: **Incident Response** (1): Aurora. **MCP Servers** (1): CallMeMCP. Updated the OpenSRE entry to its new name and site, OpenSRE.in. Hygiene pass removing 24 entries. **Shut down or archived** (8): Roo Code, Flowise, Terrascan, Glasskube, IncidentFox, Plandex, Parity, Shoreline. **Acquired or absorbed** (8): Jit (Torq), Resourcely (Cursor), Blameless (FireHydrant), Spot by NetApp (Flexera), Slim.AI (Aikido), Codefresh (Octopus Deploy), Windsurf (now Devin Desktop, already listed), Datafruit (pivoted away from DevOps). **Off-topic or unmaintained** (8): toprank and NotFair (SEO and ad tooling), Istio MCP Server, KubeCopilot Core, kube-agent, Terraform Copilot Prompts, Kubernetes ChatGPT Bot, ValidKube. Moved MCP entries to official successors (Atlassian, DigitalOcean, Dynatrace, incident.io, Linear, PagerDuty, Supabase, Temporal, Unleash) and refreshed renamed links: OpenCode, Goose (Agentic AI Foundation), Stategraph (formerly Terrateam), OGX (formerly Llama Stack), Skylar Advisor (formerly Zebrium), env zero, Agent Orchestrator, and more. Research additions (13): **Coding Agents** (5): Amp, GitHub Copilot CLI, Grok Build, Pi, Warp. **Agent Frameworks** (3): ContextForge, Microsoft MCP Gateway, Obot. **Kubernetes** (1): Agent Substrate. **Security** (1): Cisco DefenseClaw. **FinOps** (1): AWS FinOps Agent. **MCP Servers** (1): Azure MCP Server. **CI/CD** (1): Chunk. Research expansion (68): **MCP Servers** (14): Octopus Deploy, Zabbix, Wazuh, DBHub, SonarQube, kubectl, Kubernetes and OpenShift, AKS, GKE, VictoriaMetrics, OpenSearch, Heroku, Playwright, Last9. **Security** (9): Strix, Shannon, garak, Promptfoo, PyRIT, nono, Mantis, Pipelock, OpenShell. **Kubernetes** (7): Radar, mirrord, Kueue, Volcano, KubeRay, Gateway API Inference Extension, Kelos. **Agent Frameworks** (6): LiteLLM, ToolHive, E2B, OpenSandbox, agentregistry, kmcp. **Observability** (5): Netdata, Nightingale, Apache HertzBeat, Sentry, OpenLIT. **Incident Response** (4): Versus Incident, ilert, Better Stack, OnGrid. **Log Analysis** (4): Laminar, LangWatch, Opik, Lightrun. **Coding Agents** (3): Google Antigravity, Jules, Omnigent. **Networking** (3): Agent Router, kgateway, Kong AI Gateway. **Platform Engineering** (2): Coder, CAIPE. **Supply Chain** (2): ModelScan, Sigstore Model Transparency. **Chaos Engineering** (2): Krkn, ChaosBlade. **Migration** (2): AWS Transform, Moderne. **GitOps** (2): Akuity, Flux Operator. **FinOps** (1): OpenOps. **CI/CD** (1): Opsera. **Database** (1): pg-aiguide. **Total: 541 tools** across 20 categories.
 
@@ -302,7 +302,6 @@ AI-enhanced monitoring, alerting, and observability platforms.
 - [Selector AI](https://www.selector.ai/) - AI-powered network and infrastructure observability platform that correlates data horizontally across the stack for automated root cause analysis.
 - [InsightFinder](https://insightfinder.com/) - AI-driven reliability platform using composite AI and unsupervised machine learning for anomaly detection and root cause analysis across IT and AI systems.
 - [Maxim AI](https://www.getmaxim.ai/products/agent-observability) - AI agent observability platform providing end-to-end request tracing with real-time monitoring, evaluations, and alerting for production LLM agents.
-- [OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor) - Real-time monitoring dashboard for OpenClaw AI agents tracking token usage, session status, and message trends.
 - [Aiden for Observability](https://stackgen.com/product/aiden-for-observability) - Unified observability platform with 300+ integrations, instant setup, and AI-powered root cause analysis that eliminates tool fragmentation.
 
 ## AI Security Scanning
