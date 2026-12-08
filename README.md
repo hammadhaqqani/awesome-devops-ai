@@ -498,6 +498,7 @@ Model Context Protocol servers that give AI assistants like Claude, ChatGPT, and
 - [Postgres MCP Pro](https://github.com/crystaldba/postgres-mcp) - Community PostgreSQL MCP server with configurable read/write SQL, index tuning, query plan analysis, and database health checks.
 - [Azure MCP Server](https://github.com/microsoft/mcp) - Official Microsoft MCP server for Azure, stable since its 3.0 release in October 2026, with tools for resource management, Terraform, backup, recovery, and troubleshooting.
 - [Zabbix MCP Server](https://github.com/initMAX/zabbix-mcp-server) - MCP server covering the complete Zabbix API with multi-server support and OAuth 2.1 authentication.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed Streamable HTTP MCP pair (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) for isolated prepaid virtual Visa/Mastercard cloud/SaaS cards, 150+ country travel eSIMs, and KYT checks with zero crypto-withdrawal endpoints.
 
 ## AI-Powered CI/CD
 
