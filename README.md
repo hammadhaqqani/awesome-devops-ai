@@ -124,6 +124,7 @@ AI-powered coding agents that help write, review, and maintain infrastructure co
 - [Replit Agent](https://replit.com/ai) - AI agent that builds and deploys full-stack applications from natural language, useful for rapid prototyping of infrastructure dashboards.
 - [Trae](https://www.trae.ai/) - ByteDance's free AI-first IDE with vibe coding that generates production-ready code from natural language prompts with built-in MCP support.
 - [Sourcegraph Cody](https://sourcegraph.com/cody) - AI coding assistant with full codebase context, ideal for navigating large monorepos with shared infrastructure modules.
+- [Super Agent](https://super-agent.team/) - Always-on agent that runs Claude Code or Codex workers across your own machines, taking requests from web, phone, WeChat or Telegram.
 - [Void](https://voideditor.com/) - Open-source AI code editor forked from VS Code that supports local and remote LLMs for privacy-first infrastructure development.
 - [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google's open-source AI agent for the terminal with built-in tools, MCP server support, and a free tier of 1,000 requests per day using Gemini models.
 - [Goose](https://github.com/aaif-goose/goose) - Open-source autonomous AI agent, created by Block and now stewarded by the Agentic AI Foundation, written in Rust that installs, executes, edits, and tests with any LLM via MCP under Apache 2.0.
