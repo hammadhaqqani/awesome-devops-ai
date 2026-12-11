@@ -285,6 +285,7 @@ AI-enhanced monitoring, alerting, and observability platforms.
 - [Prometheus Operator](https://github.com/prometheus-operator/prometheus-operator) - Cloud-native monitoring foundation essential for AI-powered alerting pipelines, a CNCF project.
 - [Sentry](https://sentry.io/product/seer/) - Error and performance monitoring whose Seer AI agent finds the root cause of production issues and opens fix pull requests.
 - [Splunk AI](https://www.splunk.com/en_us/products.html) - AI-powered analytics platform for natural language search, anomaly detection, and predictive insights across IT infrastructure.
+- [Squasher](https://squasher.ai) - AI-native observability platform covering errors, logs, OpenTelemetry traces, metrics, session replay, and uptime with AI root-cause triage on every plan.
 - [Sumo Logic](https://www.sumologic.com/) - Cloud-native machine data analytics with AI-driven log analysis, threat detection, and infrastructure intelligence.
 - [Thanos](https://github.com/thanos-io/thanos) - CNCF incubating highly available Prometheus setup with long-term storage and global query view for large-scale monitoring.
 - [OpenObserve](https://github.com/openobserve/openobserve) - Open-source observability platform built in Rust covering logs, metrics, and traces with 140x lower storage costs and SQL query interface.
@@ -421,6 +422,7 @@ Model Context Protocol servers that give AI assistants like Claude, ChatGPT, and
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Microsoft's MCP server that lets AI agents drive a browser through accessibility snapshots for end-to-end testing and smoke checks.
 - [Sentry MCP Server](https://github.com/getsentry/toolkit) - Official Sentry MCP server for error tracking, issue search, and event analysis from AI agents.
 - [SonarQube MCP Server](https://github.com/SonarSource/sonarqube-mcp-server) - Official SonarQube MCP server that brings code quality and security findings into AI agents.
+- [Squasher MCP Server](https://docs.squasher.ai/integrations/mcp) - Hosted remote MCP server for querying production errors, logs, traces, metrics, uptime, and AI triage from Claude Code, Cursor, or Codex.
 - [Terraform MCP Server](https://github.com/hashicorp/terraform-mcp-server) - Official HashiCorp MCP server for Terraform module search, provider documentation, and policy enforcement.
 - [Argo CD MCP Server](https://github.com/argoproj-labs/mcp-for-argocd) - Official Argo Project MCP server enabling AI assistants to list, inspect, sync, and manage Argo CD applications via natural language.
 - [Azure DevOps MCP Server](https://github.com/microsoft/azure-devops-mcp) - Official Microsoft MCP server for Azure DevOps work items, pull requests, pipelines, repos, and wikis with Entra authentication.
