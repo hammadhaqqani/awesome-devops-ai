@@ -6,7 +6,7 @@ The AI revolution is transforming how infrastructure is built, monitored, and op
 
 **Why this list?** Engineers are adopting AI tooling faster than any technology shift in history, but the landscape is fragmented across hundreds of repos, products, and frameworks. This is one place to find them all.
 
-**543 tools** across **20 categories** — updated December 2026. See the [Quick Start Guide](GUIDE.md) for role-based recommendations.
+**544 tools** across **20 categories** — updated December 2026. See the [Quick Start Guide](GUIDE.md) for role-based recommendations.
 
 If this list is useful, please give it a star to help others find it.
 
@@ -48,7 +48,7 @@ If this list is useful, please give it a star to help others find it.
 
 ## What's New
 
-**December 2026** — Merged 3 community PRs adding 3 link-verified entries: **Agent Frameworks** (1): Agent Barn. **MCP Servers** (1): Buddy.Works MCP Server. **FinOps** (1): Kaeso. Removed OpenClaw Monitor, whose GitHub repo and account were deleted. **Total: 543 tools** across 20 categories.
+**December 2026** — Merged 5 community PRs adding 5 link-verified entries: **Agent Frameworks** (1): Agent Barn. **MCP Servers** (1): Buddy.Works MCP Server. **FinOps** (1): Kaeso. **Incident Response** (1): Polylane. **CI/CD** (1): ProPR. Removed OpenClaw Monitor, whose GitHub repo and account were deleted, and TierZero AI, whose site has gone offline. **Total: 544 tools** across 20 categories.
 
 **November 2026** — Merged 2 community PRs adding 2 link-verified entries: **Incident Response** (1): Aurora. **MCP Servers** (1): CallMeMCP. Updated the OpenSRE entry to its new name and site, OpenSRE.in. Hygiene pass removing 24 entries. **Shut down or archived** (8): Roo Code, Flowise, Terrascan, Glasskube, IncidentFox, Plandex, Parity, Shoreline. **Acquired or absorbed** (8): Jit (Torq), Resourcely (Cursor), Blameless (FireHydrant), Spot by NetApp (Flexera), Slim.AI (Aikido), Codefresh (Octopus Deploy), Windsurf (now Devin Desktop, already listed), Datafruit (pivoted away from DevOps). **Off-topic or unmaintained** (8): toprank and NotFair (SEO and ad tooling), Istio MCP Server, KubeCopilot Core, kube-agent, Terraform Copilot Prompts, Kubernetes ChatGPT Bot, ValidKube. Moved MCP entries to official successors (Atlassian, DigitalOcean, Dynatrace, incident.io, Linear, PagerDuty, Supabase, Temporal, Unleash) and refreshed renamed links: OpenCode, Goose (Agentic AI Foundation), Stategraph (formerly Terrateam), OGX (formerly Llama Stack), Skylar Advisor (formerly Zebrium), env zero, Agent Orchestrator, and more. Research additions (13): **Coding Agents** (5): Amp, GitHub Copilot CLI, Grok Build, Pi, Warp. **Agent Frameworks** (3): ContextForge, Microsoft MCP Gateway, Obot. **Kubernetes** (1): Agent Substrate. **Security** (1): Cisco DefenseClaw. **FinOps** (1): AWS FinOps Agent. **MCP Servers** (1): Azure MCP Server. **CI/CD** (1): Chunk. Research expansion (68): **MCP Servers** (14): Octopus Deploy, Zabbix, Wazuh, DBHub, SonarQube, kubectl, Kubernetes and OpenShift, AKS, GKE, VictoriaMetrics, OpenSearch, Heroku, Playwright, Last9. **Security** (9): Strix, Shannon, garak, Promptfoo, PyRIT, nono, Mantis, Pipelock, OpenShell. **Kubernetes** (7): Radar, mirrord, Kueue, Volcano, KubeRay, Gateway API Inference Extension, Kelos. **Agent Frameworks** (6): LiteLLM, ToolHive, E2B, OpenSandbox, agentregistry, kmcp. **Observability** (5): Netdata, Nightingale, Apache HertzBeat, Sentry, OpenLIT. **Incident Response** (4): Versus Incident, ilert, Better Stack, OnGrid. **Log Analysis** (4): Laminar, LangWatch, Opik, Lightrun. **Coding Agents** (3): Google Antigravity, Jules, Omnigent. **Networking** (3): Agent Router, kgateway, Kong AI Gateway. **Platform Engineering** (2): Coder, CAIPE. **Supply Chain** (2): ModelScan, Sigstore Model Transparency. **Chaos Engineering** (2): Krkn, ChaosBlade. **Migration** (2): AWS Transform, Moderne. **GitOps** (2): Akuity, Flux Operator. **FinOps** (1): OpenOps. **CI/CD** (1): Opsera. **Database** (1): pg-aiguide. **Total: 541 tools** across 20 categories.
 
@@ -259,7 +259,6 @@ AI systems that detect, investigate, and remediate production incidents.
 - [DrDroid](https://drdroid.io/) - Self-learning AI agent that builds a knowledge graph across cloud, code, and telemetry to automate faster root cause analysis and remediation.
 - [Middleware OpsAI](https://middleware.io/product/ops-ai/) - AI-powered SRE agent that detects production issues, performs root cause analysis, and can generate code fixes without human intervention.
 - [Mezmo Agentic SRE](https://www.mezmo.com/platform/agentic-sre) - AI agent that automates incident triage, root cause analysis, and remediation across logs, metrics, and traces using context engineering.
-- [TierZero AI](https://tierzero.ai/) - AI production agent that investigates incidents, triages alerts, fixes CI/CD failures, and executes remediation across the stack.
 - [Superlog](https://github.com/superloglabs/superlog) - Open-source AI observability tool that groups errors into incidents, investigates with full context, and posts a single mergeable fix PR in Slack.
 - [Aiden for SRE](https://stackgen.com/product/aiden-for-sre) - AI SRE agent that acts autonomously on recurring incidents and works complex ones alongside your team through to resolution — policy-bound and fully auditable.
 
@@ -515,8 +514,8 @@ AI tools that enhance continuous integration and delivery pipelines.
 - [Mergify](https://mergify.com/) - AI-powered merge queue and PR automation with intelligent batch merging and conflict resolution.
 - [Opsera](https://opsera.ai/) - Agentic DevOps platform with AI agents for pipeline orchestration, security remediation, and software delivery insights.
 - [Orbi](https://github.com/orbi-build/orbi) - Self-hosted coding agent that ships labelled GitHub issues as reviewed, merged pull requests and tagged releases, and also works ops tickets.
-- [ProPR](https://github.com/integry/propr) - Runs isolated coding agents in parallel with Docker and Git worktrees to turn labeled GitHub issues into reviewable pull requests.
 - [PR-Agent](https://github.com/The-PR-Agent/pr-agent) - AI-powered pull request analysis that auto-describes, reviews, improves, and generates tests for GitHub, GitLab, and Bitbucket.
+- [ProPR](https://github.com/integry/propr) - Runs isolated coding agents in parallel with Docker and Git worktrees to turn labeled GitHub issues into reviewable pull requests.
 - [Tekton](https://github.com/tektoncd/pipeline) - Cloud-native CI/CD building blocks for Kubernetes providing the foundation for AI-orchestrated build and deploy pipelines.
 - [Trunk](https://trunk.io/) - Developer experience platform with AI-powered code quality checks, merge queues, and flaky test management.
 - [Devtron](https://github.com/devtron-labs/devtron) - Kubernetes-native DevOps platform with AI-driven cost optimization, multi-cluster management, and integrated CI/CD with canary deployments and automated rollbacks.
