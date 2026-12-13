@@ -239,6 +239,7 @@ AI systems that detect, investigate, and remediate production incidents.
 - [Opsgenie](https://www.atlassian.com/software/opsgenie) - Incident management with AI-powered alert routing, on-call scheduling, and intelligent escalation by Atlassian.
 - [PagerDuty AIOps](https://www.pagerduty.com/platform/aiops/) - AI event correlation, noise reduction, and intelligent routing that reduces alert fatigue with ML-based grouping.
 - [PagerDuty SRE Agent](https://www.pagerduty.com/platform/ai-agents/sre/) - Virtual responder with shared agent memory that investigates incidents using logs, diagnostics, runbooks, and incident history, then recommends or executes approved remediations across 750+ integrations.
+- [Polylane](https://polylane.com) - AI agents that watch alarms, investigate incidents across your code and infrastructure, and fix production issues before anyone gets paged.
 - [Keep](https://github.com/keephq/keep) - Open-source AIOps platform that correlates, deduplicates, and routes alerts from any monitoring tool with AI-powered noise reduction and workflow automation.
 - [Rootly](https://rootly.com/) - AI-powered incident management with automated timelines, AI-generated postmortems, and Slack-native workflows.
 - [Sherlocks AI](https://www.sherlocks.ai/) - AI SRE platform whose agents investigate production alerts to a root cause across AWS, GCP, Azure, and Kubernetes, with an on-prem data option.
