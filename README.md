@@ -120,6 +120,7 @@ AI-powered coding agents that help write, review, and maintain infrastructure co
 - [Omnigent](https://github.com/omnigent-ai/omnigent) - Open-source meta-harness that orchestrates Claude Code, Codex, Cursor, Pi, and custom agents behind one interface so teams can swap harnesses without rewriting workflows.
 - [OpenCode](https://github.com/anomalyco/opencode) - Open-source terminal AI coding agent supporting 75+ models from Claude, OpenAI, Gemini, and local providers with Build and Plan modes.
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Open-source AI software engineering platform (MIT) with 77.6% SWEBench success rate, autonomous shell commands, file navigation, and debugging capabilities.
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Local-first desktop workspace that coordinates coding agents to plan, edit, and check changes in Git repositories, including CI configuration.
 - [Qwen Code](https://github.com/QwenLM/Qwen3-Coder) - Alibaba Qwen's official CLI coding agent with 20k+ stars supporting Qwen3-Coder models for infrastructure code generation and refactoring.
 - [Replit Agent](https://replit.com/ai) - AI agent that builds and deploys full-stack applications from natural language, useful for rapid prototyping of infrastructure dashboards.
 - [Trae](https://www.trae.ai/) - ByteDance's free AI-first IDE with vibe coding that generates production-ready code from natural language prompts with built-in MCP support.
