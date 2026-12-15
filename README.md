@@ -429,6 +429,7 @@ Model Context Protocol servers that give AI assistants like Claude, ChatGPT, and
 - [JFrog MCP Server](https://github.com/jfrog/jfrog-mcp-server) - Official JFrog MCP server for Artifactory repository management, artifact search, security scanning, and supply chain management via AI agents.
 - [Notion MCP Server](https://developers.notion.com/docs/mcp) - Official Notion MCP server providing AI tools with semantic search across workspaces and connected sources plus page creation capabilities.
 - [Prometheus MCP Server](https://github.com/pab1it0/prometheus-mcp-server) - MCP server for querying Prometheus metrics via PromQL from AI agents, compatible with Claude Desktop, VS Code, and Cursor.
+- [prom-mcp](https://github.com/aniketatgithub/prom-mcp) - Prometheus MCP server that explains firing alerts with their rule definitions and discovers series before querying, single Go binary for Claude Code, Cursor, and other MCP clients.
 - [Slack MCP Server](https://docs.slack.dev/ai/slack-mcp-server/) - Official Slack MCP server enabling AI assistants to search messages, read channel histories, send messages, and manage canvases securely.
 - [Pulumi MCP Server](https://www.pulumi.com/docs/ai/mcp-server/) - Official Pulumi MCP server for infrastructure previews, resource lookups, and delegating complex IaC tasks to Pulumi Neo from AI assistants.
 - [Vercel MCP Server](https://github.com/vercel-labs/mcp-handler) - MCP adapter by Vercel for integrating AI agents with serverless deployment and edge function management.
