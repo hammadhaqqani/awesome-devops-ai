@@ -303,6 +303,7 @@ AI-enhanced monitoring, alerting, and observability platforms.
 - [InsightFinder](https://insightfinder.com/) - AI-driven reliability platform using composite AI and unsupervised machine learning for anomaly detection and root cause analysis across IT and AI systems.
 - [Maxim AI](https://www.getmaxim.ai/products/agent-observability) - AI agent observability platform providing end-to-end request tracing with real-time monitoring, evaluations, and alerting for production LLM agents.
 - [Aiden for Observability](https://stackgen.com/product/aiden-for-observability) - Unified observability platform with 300+ integrations, instant setup, and AI-powered root cause analysis that eliminates tool fragmentation.
+- [traceroot](https://github.com/traceroot-ai/traceroot) - Open-source observability platform for AI agents that traces runs, flags failing production traces with LLM-judge detectors, and groups repeat failures with root cause analysis.
 
 ## AI Security Scanning
 
