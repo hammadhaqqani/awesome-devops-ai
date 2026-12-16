@@ -317,6 +317,7 @@ AI-powered security tools for infrastructure, containers, and supply chain.
 - [Lacework FortiCNAPP](https://www.fortinet.com/products/forticnapp) - Cloud security platform, now part of Fortinet, with behavioral AI that detects anomalies and threats across cloud workloads without rules.
 - [Mantis](https://github.com/google/mantis) - Google's modular toolkit that lets AI coding agents autonomously find, reproduce, and patch vulnerabilities in any stack.
 - [MCP-Scan](https://labs.snyk.io/) - Open-source tool for analyzing Model Context Protocol security issues and auditing MCP servers for vulnerabilities.
+- [node9](https://github.com/node9-ai/node9-proxy) - Open-source access control for AI coding agents and MCP servers that checks every tool call before it runs and holds risky actions for approval.
 - [nono](https://github.com/nolabs-ai/nono) - Kernel-enforced sandbox for AI agents that restricts filesystem, network, and credential access with no setup.
 - [OpenShell](https://github.com/NVIDIA/OpenShell) - NVIDIA's open-source runtime that runs autonomous AI agents in sandboxes with policy-controlled filesystem, network, and inference access.
 - [Orca Security](https://orca.security/) - Agentless cloud security with AI-powered risk prioritization across workloads, configurations, and identities.
