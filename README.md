@@ -511,6 +511,7 @@ AI tools that enhance continuous integration and delivery pipelines.
 - [Depot](https://depot.dev/) - Managed CI build infrastructure with up to 40x faster Docker builds through intelligent layer caching and remote execution.
 - [GitLab Duo](https://about.gitlab.com/gitlab-duo/) - AI across the GitLab DevSecOps platform with code suggestions, root cause analysis, vulnerability resolution, and CI/CD pipeline generation.
 - [Harness AIDA](https://www.harness.io/products/aida) - AI Development Assistant for intelligent pipeline creation, failure analysis, and deployment optimization.
+- [Keploy](https://keploy.io/) - Records real API traffic as regression tests and dependency mocks, and uses AI to generate more tests from OpenAPI specs for CI pipelines.
 - [Mergify](https://mergify.com/) - AI-powered merge queue and PR automation with intelligent batch merging and conflict resolution.
 - [Opsera](https://opsera.ai/) - Agentic DevOps platform with AI agents for pipeline orchestration, security remediation, and software delivery insights.
 - [Orbi](https://github.com/orbi-build/orbi) - Self-hosted coding agent that ships labelled GitHub issues as reviewed, merged pull requests and tagged releases, and also works ops tickets.
