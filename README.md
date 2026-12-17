@@ -568,6 +568,7 @@ General-purpose AI agent frameworks with strong infrastructure and DevOps use ca
 - [Dify](https://github.com/langgenius/dify) - LLM application development platform with agent workflows, RAG, and model management for building custom DevOps chatbots.
 - [E2B](https://github.com/e2b-dev/E2B) - Open-source secure cloud sandboxes that give AI agents an isolated environment for running code and tools.
 - [Haystack](https://github.com/deepset-ai/haystack) - Open-source LLM framework by deepset for building RAG pipelines and AI agents with infrastructure knowledge bases.
+- [Jiva](https://github.com/KarmaloopAI/Jiva) - Open-source CLI-first autonomous agent framework with MCP server support, a skills system, and planning separated from execution.
 - [kmcp](https://github.com/kagent-dev/kmcp) - CLI and Kubernetes controller from the kagent project for building, testing, and deploying MCP servers.
 - [LangChain](https://github.com/langchain-ai/langchain) - Framework for building LLM-powered applications, widely used for building custom DevOps agents with tool integrations.
 - [LangChain Deep Agents](https://github.com/langchain-ai/deepagents) - Reference agent harness from LangChain with built-in planning tools, filesystem backend, and subagent spawning for complex infrastructure tasks.
