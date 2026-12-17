@@ -236,6 +236,7 @@ AI systems that detect, investigate, and remediate production incidents.
 - [NudgeBee](https://github.com/nudgebee/nudgebee) - Self-hosted agentic platform that investigates incidents to a cited root cause across AWS, Azure, GCP, and Kubernetes and executes approval-gated remediation runbooks.
 - [OnGrid](https://github.com/ongridio/ongrid) - Open-source ops agent that maps your infrastructure, finds root causes, and applies fixes from Slack, Telegram, Lark, or DingTalk.
 - [OpenSRE.in](https://opensre.in) - Self-hosted AI SRE platform with memory, a knowledge graph, Web UI, Slack, and Teams.
+- [Operate](https://operatex.dev/) - Self-hosted platform whose AI agents investigate production issues with your code, logs and data, and propose fixes your team approves.
 - [Opsgenie](https://www.atlassian.com/software/opsgenie) - Incident management with AI-powered alert routing, on-call scheduling, and intelligent escalation by Atlassian.
 - [PagerDuty AIOps](https://www.pagerduty.com/platform/aiops/) - AI event correlation, noise reduction, and intelligent routing that reduces alert fatigue with ML-based grouping.
 - [PagerDuty SRE Agent](https://www.pagerduty.com/platform/ai-agents/sre/) - Virtual responder with shared agent memory that investigates incidents using logs, diagnostics, runbooks, and incident history, then recommends or executes approved remediations across 750+ integrations.
