@@ -503,6 +503,7 @@ Model Context Protocol servers that give AI assistants like Claude, ChatGPT, and
 
 AI tools that enhance continuous integration and delivery pipelines.
 
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Open-source pytest plugin and CLI that checks what AI agents actually did, from recorded OpenTelemetry traces, with offline, deterministic checks and no LLM judge, usable as a CI gate through its GitHub Action.
 - [agent-qa](https://github.com/vostride/agent-qa) - Self-improving QA agent for natural-language web and mobile tests with memory, self-healing, and CLI workflows.
 - [ArgoCD](https://github.com/argoproj/argo-cd) - CNCF GitOps continuous delivery for Kubernetes that serves as the foundation for AI-driven deployment workflows.
 - [Buildkite](https://buildkite.com/) - CI/CD platform with AI-powered test analytics, flaky test detection, and intelligent pipeline optimization for infrastructure builds.
