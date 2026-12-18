@@ -530,6 +530,7 @@ AI tools that enhance continuous integration and delivery pipelines.
 - [Testsigma](https://github.com/testsigmahq/testsigma) - Open-source agentic AI test automation platform with self-healing tests, natural language test creation, and CI/CD integration.
 - [CodeRabbit](https://www.coderabbit.ai/) - AI code review tool that posts PR walkthroughs and inline suggestions across GitHub, GitLab, Azure DevOps, and Bitbucket, integrating 40+ linters and scanners.
 - [Greptile](https://www.greptile.com/) - AI code review platform that builds a graph index of the codebase and uses agent swarms to catch multi-file bugs and security risks on pull requests.
+- [ReviewRouter](https://github.com/777genius/review-router-ai) - Free-to-start, self-hostable AI code review for CI pipelines, with reviews up to 9.5x faster and 14.7x fewer tokens than a general-purpose agent (upstream OpenCodeReview benchmark) and a dashboard for review memory, skills, MCP tools and statistics.
 - [Sourcery](https://www.sourcery.ai/) - AI code review tool delivering automated reviews and suggested fixes on GitHub and GitLab pull requests across 30+ languages.
 - [Chunk](https://chunk.ai/) - CircleCI's agent that validates AI-generated code in clean Linux microVMs before it reaches CI and diagnoses or fixes failing builds and flaky tests.
 
