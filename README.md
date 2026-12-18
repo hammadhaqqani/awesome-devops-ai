@@ -371,6 +371,7 @@ AI-powered security tools for infrastructure, containers, and supply chain.
 
 AI and automation tools for cloud cost management, FinOps, and resource optimization.
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - Self-hosted AI API gateway that meters usage, applies per-model and per-customer pricing, and settles prepaid balances across upstream model providers.
 - [Anodot](https://www.anodot.com/) - AI-powered cloud cost management with autonomous anomaly detection, optimization recommendations, and commitment management.
 - [CAST AI](https://cast.ai/) - AI-powered Kubernetes cost optimization with automated rightsizing, spot instance management, and cluster autoscaling.
 - [CloudZero](https://www.cloudzero.com/) - Cloud cost intelligence platform with AI-driven cost allocation, anomaly detection, and unit economics tracking.
