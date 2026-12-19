@@ -266,6 +266,7 @@ AI systems that detect, investigate, and remediate production incidents.
 
 AI-enhanced monitoring, alerting, and observability platforms.
 
+- [Agnost AI](https://agnost.ai/) - Monitoring and evals for AI agents in production that judges every conversation from OpenTelemetry traces and runs evals as a CI check.
 - [Apache HertzBeat](https://github.com/apache/hertzbeat) - Agentless open-source real-time observability system with AI-assisted monitoring, alerting, and an MCP server.
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) - Open-source AI observability platform with OpenTelemetry-based tracing, model drift detection, and RAG debugging for production AI systems.
 - [Chronosphere](https://chronosphere.io/) - Cloud-native observability platform with AI-driven data optimization that reduces telemetry costs while preserving critical signals.
