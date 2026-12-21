@@ -233,6 +233,7 @@ AI systems that detect, investigate, and remediate production incidents.
 - [ilert](https://www.ilert.com/) - Incident management platform for alerting, on-call, and status pages with AI agents that triage alerts, investigate incidents, and draft postmortems.
 - [incident.io](https://incident.io/) - Incident management platform with AI-powered summaries, automated workflows, and native Slack integration for end-to-end response.
 - [Moogsoft](https://www.moogsoft.com/) - AIOps platform with AI-driven noise reduction, correlation, and situation awareness for reducing alert fatigue.
+- [NOFire AI](https://www.nofire.ai) - Ready-made agents for on-call, incidents, tickets and changes, plus an agent studio to build your own agentic operations, on a safe agentic execution runtime.
 - [NudgeBee](https://github.com/nudgebee/nudgebee) - Self-hosted agentic platform that investigates incidents to a cited root cause across AWS, Azure, GCP, and Kubernetes and executes approval-gated remediation runbooks.
 - [OnGrid](https://github.com/ongridio/ongrid) - Open-source ops agent that maps your infrastructure, finds root causes, and applies fixes from Slack, Telegram, Lark, or DingTalk.
 - [OpenSRE.in](https://opensre.in) - Self-hosted AI SRE platform with memory, a knowledge graph, Web UI, Slack, and Teams.
