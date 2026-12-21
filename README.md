@@ -112,6 +112,7 @@ AI-powered coding agents that help write, review, and maintain infrastructure co
 - [Gemini Code Assist](https://docs.cloud.google.com/gemini/docs/codeassist/overview) - Google Cloud AI coding assistant with Gemini models, deep GCP integration, and infrastructure code generation.
 - [GitHub Copilot](https://github.com/features/copilot) - AI pair programmer integrated into VS Code, JetBrains, and CLI, with Copilot Workspace for multi-file infrastructure changes.
 - [Google Antigravity](https://antigravity.google/) - Google's agent-first development platform where autonomous agents plan, write, and verify code across the editor, terminal, and browser.
+- [J&Jo](https://jandjo.com/) - Commercial agentic software factory that runs coding agents in parallel on Jira or GitHub tickets; by default a named person approves each merge.
 - [JetBrains AI](https://www.jetbrains.com/ai/) - AI assistant built into IntelliJ-based IDEs with context-aware infrastructure code completions and explanations.
 - [Jules](https://jules.google/) - Google's asynchronous coding agent that clones a repository into a cloud VM, works through tasks in the background, and opens pull requests.
 - [Lovable](https://lovable.dev/) - AI-powered full-stack app builder that generates production-ready applications from natural language descriptions with one-click deploy.
