@@ -308,6 +308,7 @@ AI-enhanced monitoring, alerting, and observability platforms.
 
 AI-powered security tools for infrastructure, containers, and supply chain.
 
+- [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Deterministic static analysis for AI agent and MCP server code across nine SDKs and seven languages that flags reliability and security misconfigurations, emits SARIF for CI gates, and applies the suggested fixes as targeted edits.
 - [Aqua Security](https://www.aquasec.com/) - Cloud-native security platform with AI-powered runtime protection, image scanning, and compliance enforcement for containers.
 - [Checkov](https://github.com/bridgecrewio/checkov) - Static analysis for IaC security that scans Terraform, CloudFormation, Kubernetes, Helm, and Dockerfile for misconfigurations.
 - [Falco](https://github.com/falcosecurity/falco) - CNCF graduated cloud-native runtime security project for threat detection in containers and Kubernetes.
@@ -334,6 +335,7 @@ AI-powered security tools for infrastructure, containers, and supply chain.
 - [tfsec](https://github.com/aquasecurity/tfsec) - Security scanner for Terraform code that checks for security misconfigurations and compliance violations.
 - [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes.
 - [Trivy](https://github.com/aquasecurity/trivy) - Comprehensive open-source vulnerability scanner for containers, IaC, Kubernetes, and code that is fast, accurate, and widely adopted.
+- [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) - Runs an agent tool in an isolated sandbox, observes the network destinations it actually reaches, and generates a least-privilege network policy draft plus findings for hardcoded credentials and missing timeouts.
 - [Wiz](https://www.wiz.io/) - Cloud security platform that unifies vulnerability findings with cloud context to prioritize exploitable risks.
 - [Kyverno](https://github.com/kyverno/kyverno) - CNCF incubating Kubernetes-native policy engine for validating, mutating, and generating configurations.
 - [OPA Gatekeeper](https://github.com/open-policy-agent/gatekeeper) - Policy controller for Kubernetes based on Open Policy Agent for admission control and audit.
