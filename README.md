@@ -444,6 +444,7 @@ Model Context Protocol servers that give AI assistants like Claude, ChatGPT, and
 - [Dynatrace MCP Server](https://www.dynatrace.com/hub/detail/dynatrace-mcp-server/) - Official Dynatrace remote MCP server bringing real-time observability data including metrics, traces, and logs into AI development workflows.
 - [CircleCI MCP Server](https://github.com/CircleCI-Public/mcp-server-circleci) - Official CircleCI MCP server for interacting with pipelines, builds, and workflows through natural language in any MCP-compatible client.
 - [Buildkite MCP Server](https://github.com/buildkite/buildkite-mcp-server) - Official Buildkite MCP server exposing pipelines, builds, jobs, and test data for AI tools and agents.
+- [Depot MCP Server](https://depot.dev/docs/mcp) - Official remote Depot MCP server for investigating failed builds, inspecting CI runs, comparing usage, and searching documentation.
 - [MongoDB MCP Server](https://github.com/mongodb-js/mongodb-mcp-server) - Official MongoDB MCP server for connecting Atlas, Community, or Enterprise deployments to AI assistants for natural language database management.
 - [Redis MCP Server](https://github.com/redis/mcp-redis) - Official Redis MCP server providing a natural language interface for managing and searching data in Redis.
 - [Neon MCP Server](https://github.com/neondatabase/mcp-server-neon) - Official Neon MCP server for managing serverless PostgreSQL projects, branches, and running SQL queries through AI assistants.
