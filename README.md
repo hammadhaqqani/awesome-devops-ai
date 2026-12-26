@@ -516,6 +516,7 @@ AI tools that enhance continuous integration and delivery pipelines.
 - [Orbi](https://github.com/orbi-build/orbi) - Self-hosted coding agent that ships labelled GitHub issues as reviewed, merged pull requests and tagged releases, and also works ops tickets.
 - [PR-Agent](https://github.com/The-PR-Agent/pr-agent) - AI-powered pull request analysis that auto-describes, reviews, improves, and generates tests for GitHub, GitLab, and Bitbucket.
 - [ProPR](https://github.com/integry/propr) - Runs isolated coding agents in parallel with Docker and Git worktrees to turn labeled GitHub issues into reviewable pull requests.
+- [ShipGuard Action](https://github.com/Sa7cez/shipguard-action) - GitHub Action that runs a 23-check launch-hygiene audit on a public HTTPS URL with a 0-10 score and Step Summary.
 - [Tekton](https://github.com/tektoncd/pipeline) - Cloud-native CI/CD building blocks for Kubernetes providing the foundation for AI-orchestrated build and deploy pipelines.
 - [Trunk](https://trunk.io/) - Developer experience platform with AI-powered code quality checks, merge queues, and flaky test management.
 - [Devtron](https://github.com/devtron-labs/devtron) - Kubernetes-native DevOps platform with AI-driven cost optimization, multi-cluster management, and integrated CI/CD with canary deployments and automated rollbacks.
