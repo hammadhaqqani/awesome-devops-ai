@@ -309,6 +309,7 @@ AI-enhanced monitoring, alerting, and observability platforms.
 AI-powered security tools for infrastructure, containers, and supply chain.
 
 - [Aqua Security](https://www.aquasec.com/) - Cloud-native security platform with AI-powered runtime protection, image scanning, and compliance enforcement for containers.
+- [Barrion](https://barrion.io/ai-pentesting) - Agentic pentesting for web apps and APIs that runs on demand, on a schedule, or from CI/CD through its API.
 - [Checkov](https://github.com/bridgecrewio/checkov) - Static analysis for IaC security that scans Terraform, CloudFormation, Kubernetes, Helm, and Dockerfile for misconfigurations.
 - [Falco](https://github.com/falcosecurity/falco) - CNCF graduated cloud-native runtime security project for threat detection in containers and Kubernetes.
 - [garak](https://github.com/NVIDIA/garak) - NVIDIA's open-source LLM vulnerability scanner that probes models for prompt injection, jailbreaks, data leakage, and other failure modes.
