@@ -99,6 +99,7 @@ The most popular open-source projects in this list by GitHub stars.
 AI-powered coding agents that help write, review, and maintain infrastructure code including Terraform, Kubernetes manifests, Dockerfiles, and CI/CD pipelines.
 
 - [Aider](https://github.com/aider-ai/aider) - Terminal-based AI pair programming that works with any LLM, great for infrastructure repos with git-commit-per-change workflows.
+- [Alook](https://alook.ai/) - Open-source (Apache-2.0) multiplayer team chat where engineers bring local Claude Code, Codex, and OpenCode agents into shared channels to collaborate on infrastructure with zero token markup.
 - [Amazon Q Developer](https://aws.amazon.com/q/developer/) - AWS-native AI assistant with deep CloudFormation, CDK, and AWS service knowledge.
 - [Augment Code](https://www.augmentcode.com/) - AI coding platform with deep codebase understanding, multi-repo context, and enterprise-grade infrastructure code generation.
 - [Bolt](https://bolt.new/) - StackBlitz AI-powered full-stack development environment that generates and deploys applications directly in the browser.
