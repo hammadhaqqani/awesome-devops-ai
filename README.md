@@ -278,6 +278,7 @@ AI-enhanced monitoring, alerting, and observability platforms.
 - [Groundcover](https://www.groundcover.com/) - eBPF-based observability platform with AI-powered root cause analysis that requires zero instrumentation.
 - [Honeycomb](https://www.honeycomb.io/) - Observability platform with AI-powered query assistant that translates natural language into complex queries for debugging distributed systems.
 - [Metoro Guardian](https://metoro.io/) - AI observability copilot combining telemetry and code analysis for accurate root cause identification and auto-generated fix PRs.
+- [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compares recorded agent missions to locate step-level differences in reported model usage.
 - [Netdata](https://github.com/netdata/netdata) - Real-time full-stack observability agent with per-second metrics, ML anomaly detection on every metric, AI troubleshooting, and a built-in MCP server.
 - [New Relic AI](https://newrelic.com/platform/new-relic-ai) - AI monitoring assistant with natural language querying, anomaly explanation, and intelligent alert correlation.
 - [Nightingale](https://github.com/ccfos/nightingale) - Open-source self-hosted alerting for metrics, logs, and databases with a built-in AI agent and MCP server.
