@@ -399,6 +399,7 @@ Model Context Protocol servers that give AI assistants like Claude, ChatGPT, and
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - Comprehensive curated list of all MCP servers across every category.
 - [Buddy.Works MCP Server](https://buddy.works/docs/ai-agents/mcp) - Official Buddy remote MCP server for running pipelines, reading build logs, and managing sandboxes, deployment targets, and domains from AI agents.
 - [CallMeMCP](https://github.com/radres/call-me) - MCP server that lets an agent ring an engineer's iPhone, ask a question aloud, and return the spoken answer as text; the iPhone app needs a paid subscription.
+- [ChronoVM](https://github.com/apenugon/chronovm) - Remote Streamable HTTP MCP server for Linux 6.12 KVM microVM sandboxes with ~2 ms Merkle forks, 3-way parallel swarm merge, and zero-cost HITL freeze checkpoints.
 - [Cloudflare MCP Server](https://github.com/cloudflare/mcp-server-cloudflare) - Official Cloudflare MCP server for managing Workers, KV, R2, and DNS from AI agents.
 - [Datadog MCP Server](https://github.com/datadog-labs/mcp-server) - MCP server for querying Datadog metrics, monitors, dashboards, and logs from AI agents.
 - [DBHub](https://github.com/bytebase/dbhub) - Bytebase's token-efficient database MCP server for PostgreSQL, MySQL, SQL Server, Oracle, MariaDB, and SQLite.
