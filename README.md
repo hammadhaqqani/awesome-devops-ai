@@ -324,6 +324,7 @@ AI-powered security tools for infrastructure, containers, and supply chain.
 - [Prisma Cloud](https://www.paloaltonetworks.com/prisma/cloud) - Comprehensive cloud-native application protection platform with AI-driven vulnerability prioritization and compliance.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Open-source testing and red teaming tool for prompts, agents, and RAG pipelines with vulnerability scanning that runs in CI.
 - [PyRIT](https://github.com/microsoft/PyRIT) - Microsoft's open-source AI red teaming toolkit for testing generative AI systems with automated scans and adaptive multi-turn attacks.
+- [Rook](https://github.com/LambdaTest/rook) - CLI that tests AI agents with generated adversarial scenarios and scans agent settings, MCP definitions, hooks, and skills in CI.
 - [Semgrep](https://github.com/semgrep/semgrep) - Fast open-source static analysis for finding bugs and enforcing code standards across 30+ languages including HCL and YAML.
 - [Shannon](https://github.com/KeygraphHQ/shannon) - AI pentester for web applications and APIs that analyzes source code, identifies attack vectors, and executes real exploits to prove vulnerabilities.
 - [Snyk](https://snyk.io/product/) - AI-powered security platform with DeepCode AI engine that scans code, containers, IaC, and AI-generated code in real-time.
