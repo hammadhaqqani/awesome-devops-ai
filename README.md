@@ -583,6 +583,7 @@ General-purpose AI agent frameworks with strong infrastructure and DevOps use ca
 - [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) - Sandbox runtime for AI agents with Docker and Kubernetes backends, multi-language SDKs, and unified sandbox APIs.
 - [Pydantic AI](https://github.com/pydantic/pydantic-ai) - Type-safe AI agent framework with native MCP support, 25+ model providers, and OpenTelemetry-based observability for DevOps automation.
 - [smolagents](https://github.com/huggingface/smolagents) - Minimalist open-source AI agent library from Hugging Face where agents write and execute Python code directly with sandboxed execution.
+- [TestMu Embody](https://www.testmuai.com/embody/) - Hosted machines that AI agents lease over MCP to build and test on, including Macs, Linux VMs, emulators, simulators, and real phones.
 - [Semantic Kernel](https://github.com/microsoft/semantic-kernel) - Microsoft's SDK for integrating LLMs into applications with plugin architecture ideal for building infrastructure automation agents.
 - [Temporal](https://github.com/temporalio/temporal) - Durable execution platform for orchestrating long-running infrastructure workflows with built-in retry and failure handling.
 - [ToolHive](https://github.com/stacklok/toolhive) - Stacklok's platform for running and managing MCP servers in isolated containers with a registry, secrets handling, and a Kubernetes operator.
