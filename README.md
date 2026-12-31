@@ -310,6 +310,7 @@ AI-powered security tools for infrastructure, containers, and supply chain.
 
 - [Aqua Security](https://www.aquasec.com/) - Cloud-native security platform with AI-powered runtime protection, image scanning, and compliance enforcement for containers.
 - [Checkov](https://github.com/bridgecrewio/checkov) - Static analysis for IaC security that scans Terraform, CloudFormation, Kubernetes, Helm, and Dockerfile for misconfigurations.
+- [DevLab MCP Scanner](https://github.com/devlab-group/mcp-scanner) - Open-source scanner that traces tool inputs to command, file, and network sinks in MCP server source and npm/PyPI packages.
 - [Falco](https://github.com/falcosecurity/falco) - CNCF graduated cloud-native runtime security project for threat detection in containers and Kubernetes.
 - [garak](https://github.com/NVIDIA/garak) - NVIDIA's open-source LLM vulnerability scanner that probes models for prompt injection, jailbreaks, data leakage, and other failure modes.
 - [GitGuardian](https://www.gitguardian.com/) - AI-powered secrets detection that scans Git repositories, CI/CD pipelines, and Docker images for exposed credentials.
