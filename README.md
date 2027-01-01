@@ -393,6 +393,7 @@ AI and automation tools for cloud cost management, FinOps, and resource optimiza
 
 Model Context Protocol servers that give AI assistants like Claude, ChatGPT, and Cursor access to DevOps tools and infrastructure.
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Open-source (Apache-2.0) MCP server and SQLite hub connecting 15 coding agents via shared rooms, human approvals, and mention wakes.
 - [AKS MCP Server](https://github.com/Azure/aks-mcp) - Official Azure MCP server that lets AI assistants inspect and operate Azure Kubernetes Service clusters.
 - [Atlassian MCP Server](https://github.com/atlassian/atlassian-mcp-server) - Official Atlassian remote MCP server for Jira and Confluence integration enabling AI agents to query issues, create tickets, and search documentation.
 - [AWS MCP Servers](https://awslabs.github.io/mcp/) - Official AWS MCP server suite covering Terraform, CDK, CloudFormation, Lambda, S3, CloudWatch, ECS, and more.
