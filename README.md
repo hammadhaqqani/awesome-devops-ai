@@ -417,6 +417,7 @@ Model Context Protocol servers that give AI assistants like Claude, ChatGPT, and
 - [MCP Reference Servers](https://github.com/modelcontextprotocol/servers) - Official MCP reference implementations including filesystem, Git, GitHub, PostgreSQL, Puppeteer, and more.
 - [Octopus Deploy MCP Server](https://github.com/OctopusDeploy/mcp-server) - Official Octopus Deploy MCP server for inspecting projects, releases, deployments, and runbooks from AI assistants.
 - [OpenSearch MCP Server](https://github.com/opensearch-project/opensearch-mcp-server-py) - Official OpenSearch MCP server for searching indices, inspecting cluster health, and running queries from AI agents.
+- [OpsCrew](https://github.com/opscrew-hub/opscrew) - CLI and MCP server that let AI assistants analyze repositories, generate OpenTofu configurations and deploy applications to a VPS.
 - [PagerDuty MCP Server](https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server) - Official hosted MCP server for PagerDuty incident management, on-call schedules, and alert routing from AI agents.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Microsoft's MCP server that lets AI agents drive a browser through accessibility snapshots for end-to-end testing and smoke checks.
 - [Sentry MCP Server](https://github.com/getsentry/toolkit) - Official Sentry MCP server for error tracking, issue search, and event analysis from AI agents.
